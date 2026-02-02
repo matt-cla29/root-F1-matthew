@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>slideshow manual and menu</title>
+    <link rel="stylesheet" href="css/stylemenu.css"> <!--link to css file for basic menu-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="CNF">
+
+    <script>
+    /* JS runs functions, one for each image*/ 
+    function fposition(x){
+        alert("message "+x);
+        document.slide.src ="images/f1aston1"+x+".jpg";
+    }
+    /*function fposition2(){
+        document.slide.src = "images/f1aston2.jpg";
+    }
+    function fposition3(){
+        document.slide.src = "images/f1aston3.jpg";
+    }*/
+    </script>
+</head>
+</body>
+    <!-- navigation bar and banner structure -->
+    <div class="navbar">
+      </ul>
+      <a class="mynav" style="font-size:40px; "href="index.html">&#127950;</a>
+      <a class="mynav" href="index.html"> HOME</a>
+      <a class="mynav" href="slidesmanual.html"> SLIDESHOW</a>
+      <a class="mynav" href="cards.html"> CARDS</a>
+    </ul>
+    </div>
+    <div class="dbanner">
+        <img name="slide" src="images/f1aston1.jpg" width="100%" /><br>
+        <a class="myicons" href="#" onclick="fposition(1)" >&#8226;</a>
+        <a class="myicons" href="#" onclick="fposition(2)" >&#9702;</a>
+        <a class="myicons" href="#" onclick="fposition(3)" >&#8226;</a>
+    </div>
+</body>
+</html>

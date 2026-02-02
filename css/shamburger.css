@@ -1,0 +1,78 @@
+body{background-color:black;color: white}
+/*#dmainbody{background-color:silver;text-align:center; width:90%; margin:auto;}*/
+
+.navcenter1{/*border :1px solid white;*/
+margin: 0;
+background-color: black;
+padding-right: 5px;
+}
+/*Add an active class to highlight the current page */
+.active {
+    border: 1px solid #71ddd0; border-radius: 5px;
+    color: black;
+    /*background-color: #107895;*/
+}
+/*set the navigation bar */
+.topnav {
+overflow: hidden; /* Force the overflow to be hidden */
+padding-left: 1%;
+padding-right: 1%;
+/* background-color: transparent;Change the color of the bar*/
+}
+a{text-decoration: none;}
+/* style the links inside the navigation bar */
+.topnav a{
+    float: left; /* change position of the options */
+    display: block;
+    color:#2e7575; /*menu and sandwich color */
+    padding: 11px ;/* change the nav bar hight +or- , change width +or -*/
+    text-decoration: none;
+    font-size: 16px;
+    font-family: helvetica;
+}
+/* change the color of links on hover */
+.topnav a:hover {border: 1px solid #c6dd71; border-radius: 5px;
+ background-color: rgb(245, 238, 180) ; /* change color when hover-*/
+ color: black;
+}
+/* Hide the link that should open and close the topnav on small screens */
+.topnav .icon {
+    display: none;
+}
+
+
+
+
+/* when the screen is less than 600 pixels wide, hide all links,
+show the link that contains should open
+and close the topnav (.icon) */
+@media screen and (max-width: 600px) {
+    .topnav a {display: none;} /*make normal menu disappears*/
+    .topnav a.icon {
+        float: left; /* icon position left-right ...  */
+        display: block; /*make the icon appears*/
+
+    }
+    /* the "responsive" class is added to the topnav with JS when
+    the user clicks on the icon.
+this class makes the topnav look good on small screens
+(display the links vertically instead of horizontally) */
+  .topnav.responsive {position: relative;}
+  .topnav.responsive a {
+    float: none;
+    display: block; /*display the links vertically */
+    text-align: center;/*change the position of words on the sandwich menu*/
+  }
+}
+
+/*settings for the icons &#8226 and &#9702;;*/
+    .myicons {font-size:40px;
+    color: #2e7575;
+    }
+    .myicons:hover{color: white;}
+
+/*settings for the div dbanner */
+    .dbanner{
+        text-align:center;
+        background-color:black;
+    }

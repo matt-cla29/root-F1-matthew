@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> responsive menu</title>
+    <link rel="stylesheet" href="css/shamburger.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" contnent="CNF bedford college">
+    <link rel="icon" type="image/gif" href="img/iconcnf.png">
+
+<script>
+    /* switch the betwwen adding or removing the "responsive" class to "topnav" when the user clicks on the icon */
+function myFunction() {
+    var x = document.getElementById("myTopnav");
+    if (x.className === "topnav") {
+        x.className += " responsive";
+    } else {
+        x.className = "topnav";
+    }
+ }
+</script>
+</head>
+<body>
+<div class="container">
+    <div class="navcenter1">
+        <div class="topnav" id="myTopnav">
+        <!-- load an icon to show a hamburger menu (bars) on small screens (&#9776 = icon code)-->
+         <a href="#" style="font-size:16px;" class="icon" onclick="myFunction()">&#9776;</a>
+         <a class="active" href=" shamburgermenu.html"> HOME</a>
+         <a href="soverflow.html"> OVERFLOW</a>
+         <a href="smediaq.html"> MEDIA QUERY</a>
+    </div> <!-- end of topnav div -->
+<div id="dmainbody">
+    <h1>Responsive menu</h1>
+    </div>
+    </div> <!--End of navcenter1-->
+    </div> <!--End of container-->
+</body>
+</html>
